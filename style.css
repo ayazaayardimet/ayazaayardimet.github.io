@@ -1642,7 +1642,9 @@ a.contact-tel:hover { text-decoration: underline; }
   color: #fff; font-size: 0.8rem; font-weight: 600; line-height: 1.35;
 }
 @media (min-width: 900px) { .hero-photo-tag { left: 20px; top: 20px; } }
-.hero-holder-name { color: var(--saffron); font-weight: 700; font-size: 1.05rem; }
+.hero-hl { color: var(--saffron); }
+.hero-card-holder { display: block; margin-top: 3px; font-size: 0.9rem; font-weight: 700; color: #a63f28; }
+.hero-card-holder span { font-size: 0.78rem; font-weight: 500; color: var(--text-soft); }
 
 /* ============== HERO ACTIONS: action bar + two tiles ============== */
 .hero-v2 .hero-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-width: 30rem; margin-top: 4px; }

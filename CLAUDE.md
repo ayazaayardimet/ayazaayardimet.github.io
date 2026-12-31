@@ -1,7 +1,7 @@
 # ayazaayardimet.github.io
 
 Static site: `index.html` + `style.css` + `script.js`, no build step. Assets are
-cache-busted with query strings (`style.css?v=44`, `script.js?v=28`) — bump them
+cache-busted with query strings (`style.css?v=46`, `script.js?v=29`) — bump them
 when those files change. UI text lives in the `I18N` object in `script.js`
 (az / tr / ru / en) and is applied via `data-i18n` attributes.
 
